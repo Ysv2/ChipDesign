@@ -2,7 +2,7 @@
 # Tiny Tapeout project information
 project:
   title:        "ChipDesign"      # Project title
-  author:       "YuSen"      # Your name
+  author:       "Ysv2"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "ColourRings"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
